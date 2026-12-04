@@ -1,0 +1,590 @@
+{
+ "bolum": "b03-thermopylai",
+ "mekanizma": "hat değişimi (yerinde, döngülü nöbet) dar geçitte, dalga dalga saldırıya karşı",
+ "kural_cumlesi": "Yunan blokları yorulunca yerinde nöbetleşir (nöbetsiz kol karşı-olgu: her blok kırılana dek döğüşür).",
+ "cerceve": "Geçit 18 kol × 0,9 m; Yunan 10 blok × 18 × 8 = 1.440; Pers 40 dalga × 18 × 8; dalga arası 900 sn; gün 12 saat (KILITLI-PLAN.md).",
+ "model_surumu": "fizibilite/fizibilite.mjs ve motor/ (f6fccf4; sarma sha256 88b7a961d991f580, kayıtların kaynak alanı)",
+ "olcu": {
+  "ad": "dagilan",
+  "tanim": "birinci gün akşamı dağılan Yunan bloğu (KILITLI-PLAN \"Önceden açıklanan ölçüler\" 1)"
+ },
+ "tohum_kok": 20261211,
+ "plan_surumu": "KILITLI-PLAN.md (f6fccf4, koşudan önce)",
+ "kosu_sayisi": 30,
+ "kollar": {
+  "duz": {
+   "c": 1,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetsiz.jsonl"
+  },
+  "duz15": {
+   "c": 1.5,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetsiz.jsonl"
+  },
+  "duz2": {
+   "c": 2,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetsiz.jsonl"
+  },
+  "duz3": {
+   "c": 3,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetsiz.jsonl"
+  },
+  "guclu": {
+   "c": 4,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetsiz.jsonl"
+  },
+  "nobet": {
+   "c": 1,
+   "nobet": 1,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetli.jsonl"
+  },
+  "nobet15": {
+   "c": 1.5,
+   "nobet": 1,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetli.jsonl"
+  },
+  "nobet2": {
+   "c": 2,
+   "nobet": 1,
+   "ara_s": 900,
+   "pers_sira": 8,
+   "kosu": 30,
+   "dosya": "kosu/ana-nobetli.jsonl"
+  },
+  "ara0-duz": {
+   "c": 1,
+   "nobet": 0,
+   "ara_s": 0,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara0-nobetsiz.jsonl"
+  },
+  "ara0-duz2": {
+   "c": 2,
+   "nobet": 0,
+   "ara_s": 0,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara0-nobetsiz.jsonl"
+  },
+  "ara0-guclu": {
+   "c": 4,
+   "nobet": 0,
+   "ara_s": 0,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara0-nobetsiz.jsonl"
+  },
+  "ara0-nobet": {
+   "c": 1,
+   "nobet": 1,
+   "ara_s": 0,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara0-nobetli.jsonl"
+  },
+  "ara0-nobet15": {
+   "c": 1.5,
+   "nobet": 1,
+   "ara_s": 0,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara0-nobetli.jsonl"
+  },
+  "ara1800-duz": {
+   "c": 1,
+   "nobet": 0,
+   "ara_s": 1800,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara1800-nobetsiz.jsonl"
+  },
+  "ara1800-duz2": {
+   "c": 2,
+   "nobet": 0,
+   "ara_s": 1800,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara1800-nobetsiz.jsonl"
+  },
+  "ara1800-guclu": {
+   "c": 4,
+   "nobet": 0,
+   "ara_s": 1800,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara1800-nobetsiz.jsonl"
+  },
+  "ara1800-nobet": {
+   "c": 1,
+   "nobet": 1,
+   "ara_s": 1800,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara1800-nobetli.jsonl"
+  },
+  "ara1800-nobet15": {
+   "c": 1.5,
+   "nobet": 1,
+   "ara_s": 1800,
+   "pers_sira": 8,
+   "kosu": 20,
+   "dosya": "kosu/kart-ara1800-nobetli.jsonl"
+  },
+  "derin-duz": {
+   "c": 1,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 16,
+   "kosu": 20,
+   "dosya": "kosu/kart-derin-nobetsiz.jsonl"
+  },
+  "derin-duz2": {
+   "c": 2,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 16,
+   "kosu": 20,
+   "dosya": "kosu/kart-derin-nobetsiz.jsonl"
+  },
+  "derin-guclu": {
+   "c": 4,
+   "nobet": 0,
+   "ara_s": 900,
+   "pers_sira": 16,
+   "kosu": 20,
+   "dosya": "kosu/kart-derin-nobetsiz.jsonl"
+  },
+  "derin-nobet": {
+   "c": 1,
+   "nobet": 1,
+   "ara_s": 900,
+   "pers_sira": 16,
+   "kosu": 20,
+   "dosya": "kosu/kart-derin-nobetli.jsonl"
+  },
+  "derin-nobet15": {
+   "c": 1.5,
+   "nobet": 1,
+   "ara_s": 900,
+   "pers_sira": 16,
+   "kosu": 20,
+   "dosya": "kosu/kart-derin-nobetli.jsonl"
+  }
+ },
+ "turetim": "kosu_ozet.py: kilitli satırların kapı biçimi; yeni koşu yok, sayı üretilmez (kosu-sonuc.jsonl = kosu/*.jsonl satırları + kol + kayip, koşu sırasıyla)",
+ "sonuc": {
+  "calistirildi": "2026-12-02 18:02:17-19:53:14 (kos-kilitli.log)",
+  "git_sha": "f6fccf4",
+  "plan_kirli": false,
+  "plan_kirli_dayanak": "çıkarım: KILITLI-PLAN.md ve kos-kilitli.sh f6fccf4'de işlendi (17:57:01), koşu 18:02:17'de başladı; plan, betik, fizibilite.mjs ve motor/ f6fccf4 ile sonuç commit'i 4af748e arasında aynı, bugünkü hâlleri ve satırlar aynı. Koşu git durumunu kendisi yazmadı.",
+  "kollar": {
+   "duz": {
+    "dosya": "kosu/ana-nobetsiz.jsonl",
+    "c": 1,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 7.2,
+    "yun_dusen_ort": 104.63,
+    "yun_kacan_ort": 937.77,
+    "pers_dusen_ort": 122.87,
+    "kirilan_ort": 8.57,
+    "gun2": true
+   },
+   "duz15": {
+    "dosya": "kosu/ana-nobetsiz.jsonl",
+    "c": 1.5,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 5.93,
+    "yun_dusen_ort": 87.53,
+    "yun_kacan_ort": 772.73,
+    "pers_dusen_ort": 141.4,
+    "kirilan_ort": 10.03,
+    "gun2": true
+   },
+   "duz2": {
+    "dosya": "kosu/ana-nobetsiz.jsonl",
+    "c": 2,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 5.07,
+    "yun_dusen_ort": 75.57,
+    "yun_kacan_ort": 659.8,
+    "pers_dusen_ort": 161.4,
+    "kirilan_ort": 11.5,
+    "gun2": true
+   },
+   "duz3": {
+    "dosya": "kosu/ana-nobetsiz.jsonl",
+    "c": 3,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 3.97,
+    "yun_dusen_ort": 61.6,
+    "yun_kacan_ort": 516.27,
+    "pers_dusen_ort": 188.63,
+    "kirilan_ort": 13.6,
+    "gun2": true
+   },
+   "guclu": {
+    "dosya": "kosu/ana-nobetsiz.jsonl",
+    "c": 4,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 3.3,
+    "yun_dusen_ort": 51.83,
+    "yun_kacan_ort": 429.43,
+    "pers_dusen_ort": 215.73,
+    "kirilan_ort": 15.63,
+    "gun2": true
+   },
+   "nobet": {
+    "dosya": "kosu/ana-nobetli.jsonl",
+    "c": 1,
+    "nobet": 1,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 2.8,
+    "yun_dusen_ort": 104.77,
+    "yun_kacan_ort": 364.27,
+    "pers_dusen_ort": 215.83,
+    "kirilan_ort": 16.33,
+    "gun2": true
+   },
+   "nobet15": {
+    "dosya": "kosu/ana-nobetli.jsonl",
+    "c": 1.5,
+    "nobet": 1,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 0.83,
+    "yun_dusen_ort": 85.33,
+    "yun_kacan_ort": 108.53,
+    "pers_dusen_ort": 241.03,
+    "kirilan_ort": 18.4,
+    "gun2": true
+   },
+   "nobet2": {
+    "dosya": "kosu/ana-nobetli.jsonl",
+    "c": 2,
+    "nobet": 1,
+    "ara_s": 900,
+    "pers_sira": 8,
+    "kosu": 30,
+    "dagilan_ort": 0.43,
+    "yun_dusen_ort": 75.3,
+    "yun_kacan_ort": 56.4,
+    "pers_dusen_ort": 261.8,
+    "kirilan_ort": 19.93,
+    "gun2": true
+   }
+  },
+  "duyarlilik": [
+   {
+    "parametre": "ara_s (dalga arası)",
+    "degerler": [
+     0,
+     1800
+    ],
+    "temel": 900,
+    "kollar": [
+     "ara0-duz",
+     "ara0-duz2",
+     "ara0-guclu",
+     "ara0-nobet",
+     "ara0-nobet15",
+     "ara1800-duz",
+     "ara1800-duz2",
+     "ara1800-guclu",
+     "ara1800-nobet",
+     "ara1800-nobet15"
+    ],
+    "kosu": 20,
+    "gun": 1,
+    "kaynak": "KILITLI-PLAN \"Kart\""
+   },
+   {
+    "parametre": "pers_sira (Pers dalga derinliği)",
+    "degerler": [
+     16
+    ],
+    "temel": 8,
+    "kollar": [
+     "derin-duz",
+     "derin-duz2",
+     "derin-guclu",
+     "derin-nobet",
+     "derin-nobet15"
+    ],
+    "kosu": 20,
+    "gun": 1,
+    "kaynak": "KILITLI-PLAN \"Kart\""
+   }
+  ],
+  "duyarlilik_kollar": {
+   "ara0-duz": {
+    "dosya": "kosu/kart-ara0-nobetsiz.jsonl",
+    "c": 1,
+    "nobet": 0,
+    "ara_s": 0,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 9.55,
+    "yun_dusen_ort": 131.5,
+    "yun_kacan_ort": 1234.0,
+    "pers_dusen_ort": 129.95,
+    "kirilan_ort": 9.05,
+    "gun2": false
+   },
+   "ara0-duz2": {
+    "dosya": "kosu/kart-ara0-nobetsiz.jsonl",
+    "c": 2,
+    "nobet": 0,
+    "ara_s": 0,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 7.5,
+    "yun_dusen_ort": 108.2,
+    "yun_kacan_ort": 977.4,
+    "pers_dusen_ort": 177.75,
+    "kirilan_ort": 12.75,
+    "gun2": false
+   },
+   "ara0-guclu": {
+    "dosya": "kosu/kart-ara0-nobetsiz.jsonl",
+    "c": 4,
+    "nobet": 0,
+    "ara_s": 0,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 5.55,
+    "yun_dusen_ort": 82.9,
+    "yun_kacan_ort": 723.45,
+    "pers_dusen_ort": 233.45,
+    "kirilan_ort": 17.0,
+    "gun2": false
+   },
+   "ara0-nobet": {
+    "dosya": "kosu/kart-ara0-nobetli.jsonl",
+    "c": 1,
+    "nobet": 1,
+    "ara_s": 0,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 9.9,
+    "yun_dusen_ort": 138.75,
+    "yun_kacan_ort": 1277.45,
+    "pers_dusen_ort": 258.05,
+    "kirilan_ort": 19.55,
+    "gun2": false
+   },
+   "ara0-nobet15": {
+    "dosya": "kosu/kart-ara0-nobetli.jsonl",
+    "c": 1.5,
+    "nobet": 1,
+    "ara_s": 0,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 9.3,
+    "yun_dusen_ort": 137.55,
+    "yun_kacan_ort": 1196.7,
+    "pers_dusen_ort": 368.05,
+    "kirilan_ort": 28.05,
+    "gun2": false
+   },
+   "ara1800-duz": {
+    "dosya": "kosu/kart-ara1800-nobetsiz.jsonl",
+    "c": 1,
+    "nobet": 0,
+    "ara_s": 1800,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 6.05,
+    "yun_dusen_ort": 89.1,
+    "yun_kacan_ort": 787.8,
+    "pers_dusen_ort": 105.1,
+    "kirilan_ort": 7.4,
+    "gun2": false
+   },
+   "ara1800-duz2": {
+    "dosya": "kosu/kart-ara1800-nobetsiz.jsonl",
+    "c": 2,
+    "nobet": 0,
+    "ara_s": 1800,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 4.05,
+    "yun_dusen_ort": 61.7,
+    "yun_kacan_ort": 527.4,
+    "pers_dusen_ort": 133.35,
+    "kirilan_ort": 9.45,
+    "gun2": false
+   },
+   "ara1800-guclu": {
+    "dosya": "kosu/kart-ara1800-nobetsiz.jsonl",
+    "c": 4,
+    "nobet": 0,
+    "ara_s": 1800,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 2.3,
+    "yun_dusen_ort": 38.7,
+    "yun_kacan_ort": 299.2,
+    "pers_dusen_ort": 164.6,
+    "kirilan_ort": 11.95,
+    "gun2": false
+   },
+   "ara1800-nobet": {
+    "dosya": "kosu/kart-ara1800-nobetli.jsonl",
+    "c": 1,
+    "nobet": 1,
+    "ara_s": 1800,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 0.85,
+    "yun_dusen_ort": 78.4,
+    "yun_kacan_ort": 110.6,
+    "pers_dusen_ort": 162.3,
+    "kirilan_ort": 12.2,
+    "gun2": false
+   },
+   "ara1800-nobet15": {
+    "dosya": "kosu/kart-ara1800-nobetli.jsonl",
+    "c": 1.5,
+    "nobet": 1,
+    "ara_s": 1800,
+    "pers_sira": 8,
+    "kosu": 20,
+    "dagilan_ort": 0.15,
+    "yun_dusen_ort": 62.0,
+    "yun_kacan_ort": 19.55,
+    "pers_dusen_ort": 176.25,
+    "kirilan_ort": 13.55,
+    "gun2": false
+   },
+   "derin-duz": {
+    "dosya": "kosu/kart-derin-nobetsiz.jsonl",
+    "c": 1,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 16,
+    "kosu": 20,
+    "dagilan_ort": 7.65,
+    "yun_dusen_ort": 110.5,
+    "yun_kacan_ort": 997.0,
+    "pers_dusen_ort": 128.1,
+    "kirilan_ort": 4.5,
+    "gun2": false
+   },
+   "derin-duz2": {
+    "dosya": "kosu/kart-derin-nobetsiz.jsonl",
+    "c": 2,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 16,
+    "kosu": 20,
+    "dagilan_ort": 5.1,
+    "yun_dusen_ort": 76.5,
+    "yun_kacan_ort": 664.2,
+    "pers_dusen_ort": 166.7,
+    "kirilan_ort": 5.75,
+    "gun2": false
+   },
+   "derin-guclu": {
+    "dosya": "kosu/kart-derin-nobetsiz.jsonl",
+    "c": 4,
+    "nobet": 0,
+    "ara_s": 900,
+    "pers_sira": 16,
+    "kosu": 20,
+    "dagilan_ort": 3.8,
+    "yun_dusen_ort": 58.3,
+    "yun_kacan_ort": 494.85,
+    "pers_dusen_ort": 223.1,
+    "kirilan_ort": 8.1,
+    "gun2": false
+   },
+   "derin-nobet": {
+    "dosya": "kosu/kart-derin-nobetli.jsonl",
+    "c": 1,
+    "nobet": 1,
+    "ara_s": 900,
+    "pers_sira": 16,
+    "kosu": 20,
+    "dagilan_ort": 4.05,
+    "yun_dusen_ort": 113.35,
+    "yun_kacan_ort": 527.1,
+    "pers_dusen_ort": 260.25,
+    "kirilan_ort": 10.05,
+    "gun2": false
+   },
+   "derin-nobet15": {
+    "dosya": "kosu/kart-derin-nobetli.jsonl",
+    "c": 1.5,
+    "nobet": 1,
+    "ara_s": 900,
+    "pers_sira": 16,
+    "kosu": 20,
+    "dagilan_ort": 1.5,
+    "yun_dusen_ort": 93.95,
+    "yun_kacan_ort": 195.2,
+    "pers_dusen_ort": 299.8,
+    "kirilan_ort": 11.85,
+    "gun2": false
+   }
+  },
+  "kahraman": {
+   "duz": {
+    "tohum": 765611396
+   },
+   "nobet": {
+    "tohum": 765611396
+   },
+   "guclu": {
+    "tohum": 765611396
+   },
+   "nobet15": {
+    "tohum": 765611396
+   }
+  },
+  "kahraman_notu": "SAHNE-PLANI \"| Kayıt |\" satırı; govde/kayit başlıklarında sira 11"
+ }
+}

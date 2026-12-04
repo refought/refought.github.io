@@ -1,0 +1,196 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Refought · We Refought Thermopylae. 105 Greeks Died, 900+ Fled. Then We Changed One Rule. · Sources</title>
+<style>
+:root{--bg:#f5f4f1;--fg:#1d1f22;--soluk:#5b5f66;--cizgi:#d9d6cf;--vurgu:#9a6b1f}
+@media (prefers-color-scheme:dark){:root{--bg:#16181b;--fg:#e6e3dc;--soluk:#9a9ea6;--cizgi:#2c2f34;--vurgu:#d6a650}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px max(16px,env(safe-area-inset-left)) 80px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 4px;text-wrap:balance} .ust{color:var(--soluk);margin:0 0 32px}
+h2{font-size:.8rem;letter-spacing:.08em;color:var(--vurgu);margin:36px 0 8px;border-top:1px solid var(--cizgi);padding-top:20px}
+li{margin:4px 0} .bolum{margin:2px 0;font-variant-numeric:tabular-nums} a{color:var(--vurgu)}
+code{font-size:.9em}
+.kay{overflow-x:auto} table{border-collapse:collapse;font-size:.85rem;font-variant-numeric:tabular-nums} th,td{border-bottom:1px solid var(--cizgi);padding:4px 8px;text-align:right;white-space:nowrap} th{white-space:normal;vertical-align:bottom;color:var(--soluk);font-weight:600} th:first-child,td:first-child{text-align:left}
+</style></head><body><main>
+<h1>We Refought Thermopylae. 105 Greeks Died, 900+ Fled. Then We Changed One Rule.</h1>
+<p class="ust">Refought · sources, parameters and the full run log for this episode</p>
+<p>Thermopylae (Thermopylai, the Hot Gates), 480 BC. The story keeps 300 Spartans; Herodotus says the Greeks fought each in turn. What is a rest worth?</p>
+<p>We built the pass on a table, 1,440 Greek pieces in ten blocks, and replayed a day in it 1,020 times: with turns, without them, and with better men.</p>
+<h2>WHAT WE DID</h2>
+<p>Herodotus (7.212.2, of the second day) says the Greeks stood by nation and &quot;each of them fought in turn&quot;, except the Phocians. He doesn&#x27;t say when they changed over, or how, or that it held the pass.</p>
+<p>Our table is an agent-based model: every soldier is a piece. The pass is 18 men across. Ten Greek blocks of 144 queue up; Persian waves of 144 come one at a time, each 15 minutes after the last one breaks, for a 12-hour day. Men tire, and recover out of the fight. A block or wave runs when 3 men in 10 are gone. With turns (the relay), a block whose front rank is half spent steps back in a lull and rests at the back of the queue. Without turns (the plain line), each block fights until it breaks. Edge is skill and kit in one number: at 4, a Greek&#x27;s blow is four times as likely to land as a Persian&#x27;s.</p>
+<p>WHAT CAME OUT (on our table, not in 480 BC)</p>
+<p>Averages of 30 replays. Brackets: the middle 80%.</p>
+<ul>
+<li>Plain line, a what-if (our rule; no source describes it): 7.2 of 10 blocks have run by nightfall (6-8). Of 1,440 Greeks, 105 fall, 938 run. The pass holds in 30 of 30.</li>
+<li>Relay, same men: 2.8 blocks run (1-5). 105 fall, 364 run. It breaks 16.3 Persian waves; the plain line, 8.6.</li>
+<li>No turns, edge 1.5, 2, 3, 4: 5.9, 5.1, 4.0, 3.3 blocks run. At 4, the strong line: 52 fall, 429 run.</li>
+<li>Relay against strong line, same 30 replays: fewer blocks lost in 17, equal in 6, more in 7. Within chance: for one day, turns are worth about a fourfold edge.</li>
+<li>Day two, runners don&#x27;t return: the relay starts with 6.9 blocks and ends with 1.9 (0-6), with blocks standing in 14 of 30. Strong line: 6.7 to 3.5, 30 of 30.</li>
+<li>Relay with an edge of 1.5: 0.8 blocks run on day one; 6.1 stand after day two (3-9), 29 of 30.</li>
+<li>No pause between waves, 20 replays: relay 9.90 blocks run, plain line 9.55. Over all no-pause rule sets the pass is lost on 48 of 100 days.</li>
+</ul>
+<h2>CHAPTERS</h2>
+<p class="bolum">0:00 Thermopylae, 480 BC: 300 Spartans or 5,000 Greeks?</p>
+<p class="bolum">0:58 Building the pass: 50 feet, 18 men across</p>
+<p class="bolum">2:00 The plain line: a 12-hour day with no turns</p>
+<p class="bolum">2:49 Herodotus&#x27; &quot;each in turn&quot;: the relay</p>
+<p class="bolum">3:42 Greek losses: who falls, who runs</p>
+<p class="bolum">4:29 The dial: how much better must each Greek be?</p>
+<p class="bolum">5:25 Day two at Thermopylae</p>
+<p class="bolum">6:14 Two days in the pass: a relay with an edge of 1.5</p>
+<p class="bolum">6:49 The 15-minute pause we made up</p>
+<p class="bolum">7:35 What our table can&#x27;t know about Thermopylae</p>
+<p class="bolum">7:49 Day three: the Phocians and the Anopaia path</p>
+<p class="bolum">8:20 What a rest is worth at Thermopylae</p>
+<p class="bolum">8:59 Leonidas, the 300 and the last day</p>
+<h2>WHAT OUR TABLE CAN&#x27;T KNOW</h2>
+<ol>
+<li>How long the Persians paused between attacks. Our 15 minutes is a guess; with no pause the result is gone.</li>
+<li>How the Greeks changed places, and when. Herodotus gives only &quot;in turn&quot;; the swap rule is ours.</li>
+<li>The mountain path. In Herodotus the pass was turned on day three, not forced.</li>
+<li>Arrows (Herodotus 7.218, 7.225) and the Spartans&#x27; feigned retreat (7.211.3).</li>
+<li>Persian pieces are Greek pieces with a different edge. The Immortals are not modelled as better.</li>
+<li>1,440 men in equal blocks, not 5,000+ in contingents of 80 to 1,000.</li>
+<li>Herodotus says &quot;few&quot; Spartans fell (7.211.3), and no contingent breaks in his two days. On our table even the relay loses blocks.</li>
+</ol>
+<h2>METHOD</h2>
+<p>Run plan and engine: commit f6fccf4. 1,020 replays of a day: 8 main rule sets x 30 first days, each with two second days (runners gone, runners back), and 15 check sets x 20. Locked before the run: the measure (Greek blocks that have run by nightfall), rule sets, replay counts, dice seeds, and the wording for each outcome. Nothing in the model changed after the lock. One wording did: the plan&#x27;s phrase was &quot;more than four times&quot;; replay by replay the gap is within chance, so we say &quot;about fourfold&quot;.</p>
+<h2>SOURCES</h2>
+<p>Full list at the link above.</p>
+<ul>
+<li>Herodotus 7.104.4, 7.176.2, 7.202-203, 7.210-212, 7.216-218, 7.222 (tr. Godley). The sum of 5,200 Greeks is ours.</li>
+<li>Diodorus 11.7.3, 11.8.2 (tr. Oldfather), over four centuries later.</li>
+<li>Kraft et al., Journal of Field Archaeology 14 (1987), 181-198: the pass in 480 BC, no more than 20-30 m wide.</li>
+</ul>
+<h2>VISUALS</h2>
+<p>Cinematic scenes are AI-generated reconstructions, labelled &quot;reconstruction&quot; on screen. The table is our own model. The 3D scenes are ours: those that follow a source carry the same label; those that show an outcome of our table say &quot;WHAT-IF · OUR TABLE&quot;. Persian shields: Herodotus says only &quot;gerra&quot;; the rectangle, 0.60 x 0.90 m, is our choice.</p>
+<p>Arrows, the feigned retreat, or more men on the mountain path: which rule should the table get next?</p>
+<h2>ALSO MEASURED</h2>
+<p>Numbers that did not fit the video description. All from the locked run; the tables further down are computed from the run log itself.</p>
+<ul>
+<li>Relay against no turns at edge 3, same 30 replays: the relay loses fewer blocks in 22, the same in 3, more in 5. Average gap 1.17 blocks. Against edge 4 the average gap is 0.50 blocks (17, 6, 7), which is within chance.</li>
+<li>Men still in line at nightfall on day one, of 1,440: relay 971, plain line 398.</li>
+<li>The relay&#x27;s front changes hands 45 times a day on average (43-48). That is about 15 minutes a turn, counting breaks as well as swaps. It follows from our swap rule and the 8-minute stamina estimate; no source gives it.</li>
+<li>First block to run: on the plain line after 82 minutes on average (52-114). On the relay none in the first 5 h 24 min, and in 2 of 30 replays none at all.</li>
+<li>Day two if every runner returns: relay 4.3 blocks standing at dusk, strong line 6.8, relay with edge 1.5 6.9, relay with edge 2 8.7. With runners gone, relay with edge 2: 0.4 blocks run on day one, 8.5 stand at the end of day two.</li>
+<li>Pause of 30 minutes, 20 replays: relay 0.85 blocks run, strong line 2.30.</li>
+<li>Persian waves 16 ranks deep, 20 replays: relay 4.05 blocks run, no turns at edge 2 5.10, strong line 3.80. Edge 3 was not run at this depth. &quot;An edge of about three to four&quot; in the video is read between edge 2 and edge 4, nearer 4.</li>
+<li>No pause, 20 replays: relay 9.90 blocks run, plain line 9.55. Persians fallen per Greek fallen: relay 1.9, plain line 1.0. So turns still cost the Persians more, but stop no block from running.</li>
+<li>The day shown on the table is replay 11 of 30 (dice seed 765611396), picked as the most typical day (closest to the averages), not for the story. In that replay, on the plain line, 97 Greeks fall and 912 run; the brass base falls at 0 h 39 min and his block runs at 1 h 16 min, with 14 fallen and 130 run. The averages on screen (105 and 938) are labelled as averages.</li>
+</ul>
+<h2>PARAMETERS</h2>
+<p>Each line: the value, then where it comes from. &quot;Estimate&quot; means no source we read gives it.</p>
+<ul>
+<li>The pass: 18 files, 0.9 m each, 16.2 m. Herodotus 7.176.2 gives half a plethron, about 15 m (Godley: &quot;fifty feet&quot;), for the way in through Trachis, and says the way is narrower in front of Thermopylae and behind it, a cart-way at Alpeni. The metres and the file spacing are our inference. Geology allows no more than 20-30 m in 480 BC (Kraft et al. 1987).</li>
+<li>Greeks: 10 equal blocks, each 18 files by 8 ranks, 144 men, 1,440 in all. Model choice. Herodotus lists 5,200 and the Locrians (no number) in contingents of 80 to 1,000. He gives no depth; 8 ranks is carried over from our hoplite episode.</li>
+<li>Persians: 40 waves a day, each 18 files by 8 ranks, 144 men. Estimate. Herodotus gives no size. Persian pieces use the same settings as Greek pieces.</li>
+<li>Pause between waves: 15 minutes after a wave breaks. Estimate. Tested at 0 and at 30 minutes.</li>
+<li>The day: 12 hours. Herodotus 7.210.2: the fight lasted &quot;all day&quot;.</li>
+<li>Breaking point: a block or a wave runs when 30% of its men are fallen or fled. Estimate.</li>
+<li>Stamina 8 minutes, recovery 15 minutes. Estimate.</li>
+<li>Edge: Greek chance to hit multiplied by the square root of the edge, Persian chance divided by it. Herodotus 7.211.2 (shorter Persian spears), Diodorus 11.7.3 (shields). The number is a dial, tested from 1 to 4. It is not a measured value.</li>
+<li>Turns: a block swaps out when its front rank is at half stamina, in a lull; the block behind steps through; the tired block goes to the back of the queue. Model choice. Herodotus gives only &quot;in turn&quot;.</li>
+<li>Day two: the fallen are gone. The men who ran are gone too (main reading) or all back (second reading). The rest re-form in blocks of 144, rounded, and start rested. Model choice.</li>
+<li>Dice: seed base 20261211, 30 seeds for each main rule set, the first 20 of them for each check.</li>
+</ul>
+<h2>MORE THAT OUR TABLE CAN&#x27;T KNOW</h2>
+<p>The seven limits in the list above are the ones on screen. The rest of the list:</p>
+<ul>
+<li>What set off a change of turn, how long a turn lasted, how many times a contingent came to the front. Nothing we read says.</li>
+<li>How deep the Greeks stood, and how the contingents were placed in the pass.</li>
+<li>How many attacks there were in a day. Herodotus says &quot;all day&quot;, and that the Medes withdrew and the Immortals took over (7.211.1).</li>
+<li>Losses on either side for the first two days. Herodotus gives none.</li>
+<li>Left out, though Herodotus has them: spears breaking (7.224.1, on the last day), men driven on with whips and crushed from behind (7.223.3, on the last day), helots (7.229, 8.25).</li>
+<li>Shield and spear are one number here. We can&#x27;t say which of them mattered more.</li>
+<li>Wave size, the 30% breaking point, stamina and recovery are estimates. In exploratory runs before the lock, a breaking point of 20% to 40% did not change the reading; those runs are not in the log.</li>
+<li>30 replays for a main rule set, 20 for a check. That is enough for the averages above and thin for the odds: the relay&#x27;s second day ranges from 0 to 6 blocks.</li>
+<li>One pass width, one block size, one queue of ten. We did not vary them in the locked run.</li>
+</ul>
+<h2>WHAT CHANGED AFTER THE LOCK</h2>
+<p>The plan was committed before the run (commit f6fccf4, file locked-plan.md below). The model and the runs did not change after it. Three readings did:</p>
+<ul>
+<li>&quot;More than four times&quot;. The plan said to use these words if the relay, with equal men, lost fewer blocks on average than the line without turns at edge 4. It did, 2.8 against 3.3. Replay by replay that gap is within chance, so the video says &quot;about a fourfold edge&quot;.</li>
+<li>Our first summary said skill alone was not enough for two days. That was wrong: the strong line still has blocks standing at the end of day two in 30 of 30 replays, with fewer blocks than it started with. The correction was made before the script was final.</li>
+<li>An early screen text said the pass was held at nightfall in every first day, under every rule. With no pause it is lost in 48 of 100. The text was corrected before the video was cut.</li>
+</ul>
+<p>Before the lock, exploratory runs with a different seed base chose the measure. &quot;Still standing after a day&quot; did not tell the rule sets apart, so we count the blocks that ran. No number from those runs is on screen.</p>
+<h2>LABELS ON SCREEN</h2>
+<ul>
+<li>&quot;reconstruction&quot;: AI-generated cinematic plates, and 3D scenes built by us that follow a source.</li>
+<li>&quot;WHAT-IF · OUR TABLE&quot;: 3D scenes that show an outcome of our table and not a report: Greeks leaving the line, the strong line, attacks with no pause. Herodotus has no Greek contingent breaking in those two days.</li>
+<li>&quot;WHAT-IF&quot; on the table: the plain line and the strong line. Our plain line follows no source. Diodorus (11.8.2) says that on day two the men in line would not give way to those whose turn it was, and still won; Herodotus puts the turns on that day.</li>
+<li>&quot;ILLUSTRATION&quot;: a staged table shot of how the breaking rule works. It is not a recorded replay.</li>
+<li>Persian wicker shields: Herodotus says only &quot;gerra&quot; (7.61.1); Diodorus (11.7.3), four centuries later, calls them small, round or irregular. The rectangular shape and the size, 0.60 by 0.90 m, are our production choice.</li>
+<li>How the swap looks in 3D, one block stepping through another, is our rule drawn. No source describes it.</li>
+<li>Greeks pale and Persians blue is our colour code, not a claim about dress.</li>
+</ul>
+<h2>SOURCES IN FULL</h2>
+<p>What we read:</p>
+<ul>
+<li>Herodotus, Histories, English translation by A. D. Godley at the Perseus Digital Library (www.perseus.tufts.edu); the Greek checked for 7.104.4, 7.176, 7.200-203, 7.210-212 and 7.217-218.</li>
+<li>7.202-203: the list of Greeks. 300 Spartans; 5,200 men listed, and the Locrians without a number. The sum is ours.</li>
+<li>7.176.2: the width of the pass.</li>
+<li>7.210.2, 7.211.1-3: the first day. The fight lasts all day; the Medes withdraw and the Immortals take over; shorter Persian spears; the Spartans&#x27; feigned retreat; &quot;few&quot; Spartans fall.</li>
+<li>7.212.1-2: the second day. The Persians expect the Greeks to be too wounded to fight; &quot;each of them fought in turn&quot;, except the Phocians.</li>
+<li>7.212.2, 7.216-218: the Anopaia path, 1,000 Phocians, arrows, the flight to the top of the mountain.</li>
+<li>7.222: who stayed on the last day: Spartans, Thespians, and Thebans kept as hostages. 700 Thespians and 400 Thebans are their numbers on arrival (7.202).</li>
+<li>7.104.4: Demaratus to Xerxes. A speech Herodotus wrote.</li>
+<li>7.61.1: Persian equipment.</li>
+<li>7.233.2 and 7.137: events Herodotus mentions that date his writing to at least fifty years after the battle. The dates (431 and 430 BC) come from modern notes, not from Herodotus.</li>
+<li>Diodorus of Sicily 11.7.3, translation by C. H. Oldfather (Loeb) at LacusCurtius (penelope.uchicago.edu). Written over four centuries after the battle.</li>
+<li>Kraft, Rapp, Szemler, Tziavos and Kase, Journal of Field Archaeology 14 (1987), pp. 181-198 (JSTOR 530139). We read the abstract, the introduction, the section on the middle gate and the conclusions.</li>
+</ul>
+<p>What we did not read:</p>
+<ul>
+<li>The commentaries on Herodotus by How and Wells and by Macan.</li>
+<li>Pritchett, Studies in Ancient Greek Topography, who disputes the width in Kraft et al. We know of the dispute at second hand only.</li>
+<li>Szemler, Cherf and Kraft (1996), Lazenby, Cartledge.</li>
+</ul>
+<h2>EVERY RULE SET, DAY ONE</h2>
+<p>Averages over the replays of each rule set, computed from runs.csv when this page is built. Brackets: 10th to 90th percentile, rounded down. no-turns-x1 is the plain line, relay-x1 the relay, no-turns-x4 the strong line; pause0 and pause30 change the 15-minute pause between waves, deep16 doubles the depth of each Persian wave.</p>
+<div class="kay"><table>
+<tr><th>rule set</th><th>replays</th><th>Greek blocks that ran, of 10</th><th>Greeks fell</th><th>Greeks ran</th><th>Persians fell</th><th>waves broken</th><th>pass held at nightfall</th></tr>
+<tr><td>no-turns-x1</td><td>30</td><td>7.20 (6-8)</td><td>105</td><td>938</td><td>123</td><td>8.6</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x1.5</td><td>30</td><td>5.93 (5-7)</td><td>88</td><td>773</td><td>141</td><td>10.0</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x2</td><td>30</td><td>5.07 (4-6)</td><td>76</td><td>660</td><td>161</td><td>11.5</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x3</td><td>30</td><td>3.97 (3-4)</td><td>62</td><td>516</td><td>189</td><td>13.6</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x4</td><td>30</td><td>3.30 (3-4)</td><td>52</td><td>429</td><td>216</td><td>15.6</td><td>30 of 30</td></tr>
+<tr><td>relay-x1</td><td>30</td><td>2.80 (1-5)</td><td>105</td><td>364</td><td>216</td><td>16.3</td><td>30 of 30</td></tr>
+<tr><td>relay-x1.5</td><td>30</td><td>0.83 (0-2)</td><td>85</td><td>109</td><td>241</td><td>18.4</td><td>30 of 30</td></tr>
+<tr><td>relay-x2</td><td>30</td><td>0.43 (0-1)</td><td>75</td><td>56</td><td>262</td><td>19.9</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x1-pause0</td><td>20</td><td>9.55 (8-10)</td><td>132</td><td>1234</td><td>130</td><td>9.1</td><td>7 of 20</td></tr>
+<tr><td>no-turns-x2-pause0</td><td>20</td><td>7.50 (6-8)</td><td>108</td><td>977</td><td>178</td><td>12.8</td><td>19 of 20</td></tr>
+<tr><td>no-turns-x4-pause0</td><td>20</td><td>5.55 (5-7)</td><td>83</td><td>723</td><td>233</td><td>17.0</td><td>20 of 20</td></tr>
+<tr><td>relay-x1-pause0</td><td>20</td><td>9.90 (9-10)</td><td>139</td><td>1277</td><td>258</td><td>19.6</td><td>2 of 20</td></tr>
+<tr><td>relay-x1.5-pause0</td><td>20</td><td>9.30 (8-10)</td><td>138</td><td>1197</td><td>368</td><td>28.1</td><td>4 of 20</td></tr>
+<tr><td>no-turns-x1-pause30</td><td>20</td><td>6.05 (5-7)</td><td>89</td><td>788</td><td>105</td><td>7.4</td><td>20 of 20</td></tr>
+<tr><td>no-turns-x2-pause30</td><td>20</td><td>4.05 (3-5)</td><td>62</td><td>527</td><td>133</td><td>9.4</td><td>20 of 20</td></tr>
+<tr><td>no-turns-x4-pause30</td><td>20</td><td>2.30 (2-3)</td><td>39</td><td>299</td><td>165</td><td>11.9</td><td>20 of 20</td></tr>
+<tr><td>relay-x1-pause30</td><td>20</td><td>0.85 (0-2)</td><td>78</td><td>111</td><td>162</td><td>12.2</td><td>20 of 20</td></tr>
+<tr><td>relay-x1.5-pause30</td><td>20</td><td>0.15 (0-1)</td><td>62</td><td>20</td><td>176</td><td>13.6</td><td>20 of 20</td></tr>
+<tr><td>no-turns-x1-deep16</td><td>20</td><td>7.65 (7-8)</td><td>110</td><td>997</td><td>128</td><td>4.5</td><td>20 of 20</td></tr>
+<tr><td>no-turns-x2-deep16</td><td>20</td><td>5.10 (4-6)</td><td>76</td><td>664</td><td>167</td><td>5.8</td><td>20 of 20</td></tr>
+<tr><td>no-turns-x4-deep16</td><td>20</td><td>3.80 (3-5)</td><td>58</td><td>495</td><td>223</td><td>8.1</td><td>20 of 20</td></tr>
+<tr><td>relay-x1-deep16</td><td>20</td><td>4.05 (2-7)</td><td>113</td><td>527</td><td>260</td><td>10.1</td><td>20 of 20</td></tr>
+<tr><td>relay-x1.5-deep16</td><td>20</td><td>1.50 (0-3)</td><td>94</td><td>195</td><td>300</td><td>11.8</td><td>20 of 20</td></tr>
+</table></div>
+<h2>EVERY RULE SET, DAY TWO</h2>
+<p>Main rule sets only. Each first day is followed by two second days: one where the men who ran do not return, one where all of them do. Survivors re-form in blocks of 144, rounded.</p>
+<div class="kay"><table>
+<tr><th>rule set</th><th>runners gone: men at dawn</th><th>blocks at dawn</th><th>blocks standing at dusk</th><th>pass held</th><th>runners back: men at dawn</th><th>blocks at dawn</th><th>blocks standing at dusk</th><th>pass held</th></tr>
+<tr><td>no-turns-x1</td><td>398</td><td>2.8</td><td>0.0 (0-0)</td><td>0 of 30</td><td>1335</td><td>9.0</td><td>1.8 (0-3)</td><td>27 of 30</td></tr>
+<tr><td>no-turns-x1.5</td><td>580</td><td>4.1</td><td>0.0 (0-0)</td><td>0 of 30</td><td>1352</td><td>9.1</td><td>3.3 (2-4)</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x2</td><td>705</td><td>4.9</td><td>0.4 (0-1)</td><td>8 of 30</td><td>1364</td><td>9.3</td><td>4.2 (3-5)</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x3</td><td>862</td><td>6.0</td><td>2.1 (1-3)</td><td>30 of 30</td><td>1378</td><td>10.0</td><td>6.0 (5-7)</td><td>30 of 30</td></tr>
+<tr><td>no-turns-x4</td><td>959</td><td>6.7</td><td>3.5 (2-5)</td><td>30 of 30</td><td>1388</td><td>10.0</td><td>6.8 (6-7)</td><td>30 of 30</td></tr>
+<tr><td>relay-x1</td><td>971</td><td>6.9</td><td>1.9 (0-6)</td><td>14 of 30</td><td>1335</td><td>9.0</td><td>4.3 (1-7)</td><td>28 of 30</td></tr>
+<tr><td>relay-x1.5</td><td>1246</td><td>8.6</td><td>6.1 (3-9)</td><td>29 of 30</td><td>1355</td><td>9.1</td><td>6.9 (4-9)</td><td>30 of 30</td></tr>
+<tr><td>relay-x2</td><td>1308</td><td>9.2</td><td>8.5 (7-10)</td><td>30 of 30</td><td>1365</td><td>9.4</td><td>8.7 (7-10)</td><td>30 of 30</td></tr>
+</table></div>
+<h2>FILES</h2>
+<p>Every first day we replayed for this episode, one row each; a main-rule-set row also carries its two second days. Columns: rule set (our English name and the plan's name), dice seed, turns on or off, edge, pause between waves in seconds, depth of a Persian wave in ranks,
+first contact and the moment the pass was lost in seconds of battle time (empty: still held at nightfall), Greek blocks that ran, when the first one ran, Persian waves broken, how often the front changed hands, Greeks fallen and fled, Persians fallen; then the same counts for the second day, once with the runners gone (d2_gone) and once with all of them back (d2_back). The parameter file was written after the run from the locked rows and the plan: it lists every rule set and repeats the averages (field names in Turkish, our working language). No new battles were run for it.</p>
+<ul>
+<li><a href="runs.csv">runs.csv</a> · All 23 rule sets: 540 first days, and the 480 second days that follow the 240 main ones (540 rows) · <a href="runs-parameters.json">parameters</a></li>
+</ul>
+</main></body></html>
